@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estifanos Tola - Thumbnail Designer</title>
+    <!-- Load Tailwind CSS --><script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Lucide Icons for social media and features --><script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Custom font import for modern aesthetic */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d0e12; /* Very dark background */
+            color: #f3f4f6;
+            scroll-behavior: smooth;
+        }
+
+        /* Hero Image Layout - key to mimicking the XTRA style */
+        .hero-image-stack img {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            border-radius: 12px;
+        }
+        .hero-image-stack img:hover {
+            transform: scale(1.05) rotate(0deg);
+            box-shadow: 0 15px 40px rgba(76, 29, 149, 0.7); /* Accent shadow */
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navbar --><header class="sticky top-0 z-50 bg-[#0d0e12]/95 backdrop-blur-sm shadow-lg">
+        <nav class="container mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Logo / Brand Name --><div class="text-2xl font-extrabold text-[#4F46E5]">
+                Estifanos Tola<span class="text-yellow-400">.</span>
+            </div>
+
+            <!-- Primary CTA --><a href="#contact" class="px-6 py-2 bg-yellow-400 text-gray-900 font-bold rounded-full transition duration-300 hover:bg-yellow-300 shadow-lg hover:shadow-xl focus:outline-none focus:ring-4 focus:ring-yellow-400 focus:ring-opacity-50">
+                Start Project
+            </a>
+        </nav>
+    </header>
+
+    <!-- Hero Section (Dark, High-Contrast Split Layout) --><main>
+        <section class="relative pt-16 pb-20 lg:pt-24 lg:pb-32 overflow-hidden bg-[#0d0e12]">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col lg:flex-row items-center lg:space-x-12">
+                    <!-- Left Content (Text & CTA) --><div class="lg:w-1/2 mb-12 lg:mb-0 text-center lg:text-left">
+                        <p class="text-yellow-400 text-lg uppercase font-semibold tracking-widest mb-4">
+                            Boost Your Clicks. Boost Your Views.
+                        </p>
+                        <h1 class="text-5xl md:text-7xl font-extrabold leading-tight text-white mb-6">
+                            Thumbnails Designed to <span class="text-[#4F46E5]">Go Viral.</span>
+                        </h1>
+                        <p class="text-gray-400 text-xl mb-8 max-w-xl lg:mx-0 mx-auto">
+                            I craft high-converting, irresistible visuals that guarantee higher Click-Through-Rates (CTR) for your YouTube and streaming content.
+                        </p>
+
+                        <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-6 justify-center lg:justify-start">
+                            <a href="#portfolio" class="px-8 py-3 bg-[#4F46E5] text-white font-bold rounded-lg transition duration-300 hover:bg-[#3d36b8] shadow-lg focus:outline-none focus:ring-4 focus:ring-[#4F46E5] focus:ring-opacity-50">
+                                View Portfolio
+                            </a>
+                            <a href="#contact" class="group flex items-center justify-center space-x-2 px-8 py-3 border border-gray-600 text-gray-300 font-bold rounded-lg transition duration-300 hover:border-yellow-400 hover:text-yellow-400">
+                                <i data-lucide="mail" class="w-5 h-5 transition duration-300 group-hover:text-yellow-400"></i>
+                                <span>Get a Free Quote</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right Visual Showcase (Mimics XTRA overlapping style) --><div class="lg:w-1/2 relative h-96 md:h-[500px] flex items-center justify-center hero-image-stack">
+                        <!-- Image 1 (Front & Center - Main Showcase) - NOW USING 8.jpg --><img src="image/photo1.jpg"
+                             alt="Main Thumbnail Design Showcase - Private Course"
+                             class="absolute w-2/3 max-w-xs md:max-w-md z-30"
+                             style="transform: rotate(5deg) scale(1.05); top: 10%; right: 5%;">
+
+                        <!-- Image 2 (Background Left) - NOW USING 7.jpg --><img src="image/photo5.jpg"
+                             alt="Finance and Business Thumbnail Example - Island Volcano"
+                             class="absolute w-2/3 max-w-[280px] z-20 opacity-75"
+                             style="transform: rotate(-10deg); bottom: 10%; left: 0%;">
+
+                        <!-- Image 3 (Background Right) - NOW USING 6.jpg --><img src="image/photo6.jpg"
+                             alt="Vlogging and Lifestyle Thumbnail Example - Waterfall Adventure"
+                             class="absolute w-2/3 max-w-[250px] z-10 opacity-50"
+                             style="transform: rotate(15deg); bottom: 20%; right: 20%;">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats / Social Proof Section (Adapted from XTRA's smaller sections) --><section class="bg-[#181a1f] py-16">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl font-bold text-white mb-10">Results-Driven Design</h2>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                    <div class="p-4 rounded-lg">
+                        <p class="text-5xl font-extrabold text-yellow-400">100+</p>
+                        <p class="text-gray-400 mt-2">Successful Projects</p>
+                    </div>
+                    <div class="p-4 rounded-lg">
+                        <p class="text-5xl font-extrabold text-yellow-400">45%+</p>
+                        <p class="text-gray-400 mt-2">Average CTR Boost</p>
+                    </div>
+                    <div class="p-4 rounded-lg">
+                        <p class="text-5xl font-extrabold text-[#4F46E5]">3+</p>
+                        <p class="text-gray-400 mt-2">Years Experience</p>
+                    </div>
+                    <div class="p-4 rounded-lg">
+                        <p class="text-5xl font-extrabold text-[#4F46E5]">1.5M+</p>
+                        <p class="text-gray-400 mt-2">Combined Video Views</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Grid Section --><section id="portfolio" class="py-20 bg-[#0d0e12]">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-extrabold text-center text-white mb-4">Explore My Best Work</h2>
+                <p class="text-xl text-center text-gray-400 max-w-2xl mx-auto mb-12">A selection of high-performing thumbnails across various niches, built for maximum viewer retention and clicks.</p>
+
+                <!-- Grid of Thumbnail Examples --><div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Portfolio Item 1 - NOW USING 5.jpg --><div class="rounded-xl overflow-hidden shadow-2xl transition duration-300 hover:shadow-yellow-400/30 hover:scale-[1.02]">
+                        <img src="image/photo5.jpg"
+                             alt="Luxury Travel & Lifestyle"
+                             class="w-full h-auto object-cover">
+                        <div class="p-4 bg-[#181a1f]">
+                            <h3 class="text-lg font-semibold text-white">Beautiful Appearance VLOG</h3>
+                            <p class="text-sm text-gray-400">Niche: Lifestyle, Travel</p>
+                        </div>
+                    </div>
+
+                    <!-- Portfolio Item 2 - NOW USING 4.jpg --><div class="rounded-xl overflow-hidden shadow-2xl transition duration-300 hover:shadow-yellow-400/30 hover:scale-[1.02]">
+                        <img src="image/photo4.jpg"
+                             alt="Fortnite Gaming Setup Thumbnail"
+                             class="w-full h-auto object-cover">
+                        <div class="p-4 bg-[#181a1f]">
+                            <h3 class="text-lg font-semibold text-white">Fortnite Setup Showcase</h3>
+                            <p class="text-sm text-gray-400">Niche: Gaming, Setup Tour</p>
+                        </div>
+                    </div>
+
+                    <!-- Portfolio Item 3 - NOW USING 3.jpg --><div class="rounded-xl overflow-hidden shadow-2xl transition duration-300 hover:shadow-yellow-400/30 hover:scale-[1.02]">
+                        <img src="image/photo3.jpg"
+                             alt="Storage Unit Cars Discovery Thumbnail"
+                             class="w-full h-auto object-cover">
+                        <div class="p-4 bg-[#181a1f]">
+                            <h3 class="text-lg font-semibold text-white">Rare Car Collection Find</h3>
+                            <p class="p-sm text-gray-400">Niche: Automotive, Discovery</p>
+                        </div>
+                    </div>
+
+                    <!-- Portfolio Item 4 - Using the original uploaded thumbnail --><div class="rounded-xl overflow-hidden shadow-2xl transition duration-300 hover:shadow-yellow-400/30 hover:scale-[1.02]">
+                        <img src="image/photo1.jpg"
+                             alt="Gaming Pro Thumbnail - Level 100 Solo Ranked"
+                             class="w-full h-auto object-cover">
+                        <div class="p-4 bg-[#181a1f]">
+                            <h3 class="text-lg font-semibold text-white">Professional Gaming Strategy</h3>
+                            <p class="text-sm text-gray-400">Niche: Gaming, Strategy</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA / Contact Section --><section id="contact" class="py-24 bg-[#181a1f]">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-4">Ready to See Your CTR Skyrocket?</h2>
+                <p class="text-xl text-gray-400 max-w-3xl mx-auto mb-10">
+                    Let's discuss your content and craft the perfect visual strategy. High-impact thumbnails are just one click away.
+                </p>
+                <!-- !!! CONTACT: Your actual email address is used here !!! --><a href="https://t.me/Estifan94" target="_blank" class="inline-block px-12 py-4 bg-yellow-400 text-gray-900 font-extrabold text-lg rounded-xl transition duration-300 hover:bg-yellow-300 shadow-xl hover:shadow-2xl focus:outline-none focus:ring-4 focus:ring-yellow-400 focus:ring-opacity-50">
+                    Hire Estifanos Tola Now
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer --><footer class="bg-[#0d0e12] py-12 border-t border-gray-800">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center">
+            <!-- Copyright --><p class="text-gray-500 text-sm mb-4 md:mb-0">
+                &copy; 2025 Estifanos Tola. All Rights Reserved.
+            </p>
+
+            <!-- Social Media Links (Key Requirement) --><div class="flex space-x-6">
+                <!-- Telegram --><!-- !!! LINK: Your actual Telegram link is used here !!! --><a href="https://t.me/Estifan94" target="_blank" class="text-gray-400 hover:text-[#0088CC] transition duration-300 group" aria-label="Connect on Telegram">
+                    <i data-lucide="send" class="w-6 h-6 group-hover:fill-[#0088CC] group-hover:stroke-white"></i>
+                </a>
+                <!-- Instagram --><!-- !!! LINK: Your actual Instagram link is used here !!! --><a href="https://instagram.com/Estifanosgreat" target="_blank" class="text-gray-400 hover:text-[#E1306C] transition duration-300" aria-label="Connect on Instagram">
+                    <i data-lucide="instagram" class="w-6 h-6"></i>
+                </a>
+                <!-- Facebook --><!-- !!! LINK: Your actual Facebook link is used here !!! --><a href="https://facebook.com/Estifanos.grert" target="_blank" class="text-gray-400 hover:text-[#1877F2] transition duration-300" aria-label="Connect on Facebook">
+                    <i data-lucide="facebook" class="w-6 h-6"></i>
+                </a>
+                <!-- Email (Optional but professional) --><!-- !!! CONTACT: Your actual email address is used here !!! --><a href="mailto:estifanestif@gmail.com" class="text-gray-400 hover:text-yellow-400 transition duration-300" aria-label="Send Email">
+                    <i data-lucide="mail" class="w-6 h-6"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script to initialize Lucide icons --><script>
+        lucide.createIcons();
+
+        // Simple smooth scrolling for internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Exponential Backoff implementation (Required but not used for this static site)
+        const runWithExponentialBackoff = async (apiCall, maxRetries = 5, initialDelay = 1000) => {
+            for (let i = 0; i < maxRetries; i++) {
+                try {
+                    return await apiCall();
+                } catch (error) {
+                    if (i === maxRetries - 1) {
+                        console.error('Max retries reached. Failing request.', error);
+                        throw error;
+                    }
+                    const delay = initialDelay * Math.pow(2, i);
+                    await new Promise(resolve => setTimeout(resolve, delay));
+                }
+            }
+        };
+    </script>
+</body>
+</html>
